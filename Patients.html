@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<head>
+     <title>Patients</title>
+     <meta charset="utf-8">
+     <meta http-equiv="x-va-compatible" content="IE=edge">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="css/style.css">
+     <link rel="stylesheet" href="css/all.css">
+     <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,200;0,300;0,400;0,600;0,700;1,100&display=swap" rel="stylesheet"> 
+</head>
+<body>               
+                   <!-- header-Patients -->
+    <section class="header-Patients">                     
+          <nav class="nav">
+            <a href=""><img src="images/logo.png"></a>
+            <div class="nav-link" id="nav-links">
+               <i class="fa-solid fa-x" onclick="hidemenu()"></i>
+               <ul>
+                 <li><a href="intex.html">Home</a></li>
+                 <li><a href="About Us.html">About Us</a></li>
+                 <li><a href="Departments.html">Departments</a></li>
+                  <li><a href="Blogs.html">Blogs</a></li>
+                  <li><a href="Patients.html">Patients</a></li>
+                 <li><a href="Contact Us.html">Contact Us</a></li>
+               </ul>
+            </div> <!-- nav-link -->
+            <i class="fa-solid fa-bars" onclick="showmenu()"></i>
+          </nav><!-- nav -->
+         <div class="text-Patients">
+               <h1>SmartCare Hospital – Patient Information Center</h1>
+          </div><!-- text-Patients-->
+    </section><!-- header-Patients -->
+
+                          <!-- Patients -->
+    <section class="patients">
+       <h1>Patients Information & Follow-up</h1>
+       <p>
+          Here you can view a sample of patient records, including their doctor,
+          department, status, and next follow-up date.
+       </p>
+        <div class="patients-search">
+          <input type="text" id="patientSearch" placeholder="Search by Patient ID or Name...">
+        </div><!-- patients-search -->
+       <div class="patients-table-wrapper">
+          <table class="patients-table" id="patientsTable">
+           <thead>
+             <tr>
+               <th>Patient ID</th>
+               <th>Patient Name</th>
+               <th>Doctor</th>
+               <th>Department</th>
+               <th>Status</th>
+               <th>Next Visit</th>
+             </tr>
+           </thead>
+           <tbody>
+              <tr>
+               <td>P001</td>
+               <td>Ahmed Hassan</td>
+               <td>Dr. Sara Youssef</td>
+                <td>Cardiology</td>
+                <td>Under Treatment</td>
+                <td>15/12/2025</td>
+             </tr>
+             <tr>
+                <td>P002</td>
+                <td>Mona Ali</td>
+                <td>Dr. Omar Khaled</td>
+                <td>Pediatrics</td>
+                <td>Discharged</td>
+               <td>-</td>
+             </tr>
+             <tr>
+               <td>P003</td>
+                <td>Khaled Mahmoud</td>
+                <td>Dr. Lina Samir</td>
+                <td>Orthopedics</td>
+                <td>In ICU</td>
+                <td>-</td>
+             </tr>
+             <tr>
+               <td>P004</td>
+                <td>Sara Ibrahim</td>
+                <td>Dr. Hany Fekry</td>
+               <td>Neurology</td>
+               <td>Under Treatment</td>
+               <td>20/12/2025</td>
+             </tr>
+             <tr>
+                <td>P005</td>
+                <td>Mahmoud Adel</td>
+                <td>Dr. Rania Fathy</td>
+                <td>Emergency</td>
+                <td>Under Observation</td>
+               <td>—</td>
+             </tr>
+             <tr>
+                <td>P006</td>
+               <td>Layla Mostafa</td>
+               <td>Dr. Karim Nabil</td>
+                <td>Radiology</td>
+                 <td>Tests Completed</td>
+                <td>28/12/2025</td>
+              </tr>
+            </tbody>
+         </table><!-- patients-table -->
+       </div><!-- patients-table-wrapper -->
+     </section><!-- patients -->
+
+                   <!-- Patient Status Cards -->
+     <section class="patient-status">
+       <h2>Patient Status Overview</h2>
+       <div class="status-cards">
+        <div class="status-card stable">
+          <h3>Stable Patients</h3>
+          <p>Patients in good condition with regular monitoring.</p>
+          <span class="status-number" data-target="42">0</span>
+       </div><!-- status-card stable -->
+
+       <div class="status-card observation">
+          <h3>Under Observation</h3>
+          <p>Patients being closely monitored by the medical team.</p>
+         <span class="status-number" data-target="18">0</span>
+        </div><!-- status-card observation -->
+
+       <div class="status-card critical">
+          <h3>Critical Cases</h3>
+          <p>Patients in intensive care requiring immediate attention.</p>
+          <span class="status-number" data-target="6">0</span>
+       </div><!-- status-card critical -->
+     </div><!-- status-cards -->
+   </section><!-- patient-status -->
+
+                    <!-- Patient Alerts -->
+     <section class="patient-alert">
+       <div class="alert-box">
+         <i class="fa-solid fa-triangle-exclamation"></i>
+         <div class="alert-text">
+           <h3>Important Patient Notice</h3>
+            <p>
+              For emergency or life-threatening conditions, please go directly to the
+              Emergency Department or call our 24/7 hotline: <strong>12345</strong>.
+           </p>
+         </div>
+       </div>
+     </section><!-- patient-alert -->
+
+                  <!-- Patient FAQs -->
+      <section class="patient-faq">
+        <h2>Patient Questions & Answers</h2>
+        <div class="faq-item">
+          <button class="faq-question">
+              What are the visiting hours?
+            <i class="fa-solid fa-chevron-down"></i>
+         </button>
+         <div class="faq-answer">
+           Visiting hours are from <strong>10:00 AM to 8:00 PM</strong> every day,
+           with special arrangements for critical cases upon doctor approval.
+         </div>
+       </div>
+
+       <div class="faq-item">
+         <button class="faq-question">
+            How can I check my medical test results?
+           <i class="fa-solid fa-chevron-down"></i>
+         </button>
+         <div class="faq-answer">
+            You can check your results through our reception desk, or securely online
+           using your Patient ID and the date of the test.
+          </div>
+       </div>
+
+       <div class="faq-item">
+          <button class="faq-question">
+            How do I book an appointment with a specific doctor?
+            <i class="fa-solid fa-chevron-down"></i>
+         </button>
+         <div class="faq-answer">
+             Appointments can be booked via our call center, hospital reception, or
+            online booking system on the hospital website.
+         </div>
+       </div>
+
+       <div class="faq-item">
+         <button class="faq-question">
+            Do you accept insurance and installment plans?
+           <i class="fa-solid fa-chevron-down"></i>
+         </button>
+         <div class="faq-answer">
+           Yes, we cooperate with multiple insurance companies and offer flexible
+           payment plans. Please contact the billing department for details.
+         </div>
+       </div>
+     </section>
+
+                 <!-- Patient Feedback Form -->
+     <section class="patient-feedback">
+        <h2>Patient Feedback</h2>
+        <p>
+           Your opinion helps us improve our services. Please share your experience at
+          SmartCare Hospital.
+       </p>
+       <form class="feedback-form">
+          <div class="form-group">
+            <label for="patient-name">Patient Name</label>
+           <input type="text" id="patient-name" placeholder="Enter your name" required>
+         </div>
+         <div class="form-group">
+           <label for="patient-id">Patient ID / File Number</label>
+           <input type="text" id="patient-id" placeholder="Enter your patient ID">
+         </div>
+         <div class="form-group">
+           <label for="feedback-doctor">Doctor / Department</label>
+           <input type="text" id="feedback-doctor" placeholder="e.g. Dr. Ahmed – Cardiology">
+         </div>
+         <div class="form-group rating-group">
+           <label>Rate Your Experience</label>
+            <div class="rating-stars">
+             <i class="fa-regular fa-star" data-value="1"></i>
+              <i class="fa-regular fa-star" data-value="2"></i>
+              <i class="fa-regular fa-star" data-value="3"></i>
+             <i class="fa-regular fa-star" data-value="4"></i>
+             <i class="fa-regular fa-star" data-value="5"></i>
+           </div>
+            <input type="hidden" id="rating-value" value="0">
+         </div>
+
+         <div class="form-group">
+            <label for="feedback-message">Your Comment</label>
+            <textarea id="feedback-message" rows="4" placeholder="Write your feedback here..."></textarea>
+         </div>
+
+         <button type="submit" class="btn feedback-btn">Submit Feedback</button>
+         <p class="feedback-success" style="display:none;">Thank you! Your feedback has been submitted.</p>
+       </form>
+     </section>
+
+     
+                        <!--ABOUT  section2  -->
+      <section class="about-hospital">
+           <h2>ABOUT SMARTCARE HOSPITAL</h2>
+        <p>
+         At SmartCare Hospital, we are dedicated to providing safe, advanced, and compassionate healthcare for every patient. Our medical team works together to offer accurate diagnosis, effective treatment, and continuous support for you and your family.
+        </p>
+       <div class="about-icons">
+         <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+         <a href="#"><i class="fa-brands fa-instagram"></i></a>
+         <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+         <a href="#"><i class="fa-brands fa-youtube"></i></a>
+       </div><!-- about-icons -->
+       <p class="about-credit">
+         Made By Mayada El-helw <i class="fa-solid fa-heart fa-beat" style="color: #ff5a3d;"></i> Thank You
+       </p>
+     </section><!-- about-hospital -->
+   <script src="Js/script.js"> </script>
+</body>
+</html>
